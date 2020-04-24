@@ -2,8 +2,8 @@
 Dirige il database dell'applicazione. Ha la possibilità di inserire dei dati nel database; essi sono:
 * descrizione degli edifici,
 * vari parametri necessari per il calcolo della valutazione e dei costi di intervento,
-* schede descrittive degli interventi visualizzati tramite output,
-* risultato dei calcoli visualizzati tramite output.
+* schede descrittive degli interventi visualizzati tramite output in base alle scelte dell'utente,
+* formule per poter effettuare i calcoli.
 
 **UTENTE**
 Colui che ha necessità di controllare delle valutazioni su un edificio da lui scelto inserendo dei dati in input, tramite un menù a tendina, avendo in modo rapido la determinazione di eventuali interventi suggeriti dalla normativa vigente così da quantificare i costi reali di intervento. 
