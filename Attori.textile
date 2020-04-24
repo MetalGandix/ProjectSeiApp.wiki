@@ -1,5 +1,5 @@
 **AMMINISTRATORE**
-Dirige il database dell'applicazione. Ha la possibilità di inserire dei dati nel database; essi sono relativi:
+Dirige il database dell'applicazione. Ha la possibilità di inserire dei dati nel database; essi sono:
 * descrizione degli edifici,
 * vari parametri necessari per il calcolo della valutazione e dei costi di intervento,
 * schede descrittive degli interventi visualizzati tramite output,
