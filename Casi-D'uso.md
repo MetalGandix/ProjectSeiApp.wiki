@@ -83,10 +83,10 @@
 3. Il caso d'uso termina
 
 * **INDIVIDUAZIONE DEGLI INTERVENTI SU UN EDIFICIO**
-1. L'utente preme il pulsante Individuazione degli interventi
+1. L'utente preme il pulsante "Individuazione degli interventi"
 2. Il sistema mostra la pagina
-3. L'utente riempie i campi di input, secondo le sue esigenze, grazie all'aiuto di un menù a tendina
-4. L'utente preme il tasto conferma
+3. L'utente riempie i campi di input, secondo le sue esigenze, grazie all'aiuto di menù a tendina
+4. L'utente preme il pulsante "Conferma"
 5. Il sistema cerca un riscontro dei dati nel database
 6. Il sistema mostra i codici associati a tutti gli interventi suggeriti
 7. L'utente seleziona un codice
@@ -94,4 +94,27 @@
 9. Il caso d'uso termina
 
 * **CALCOLO DELLE CLASSI DI VULNERABILITA' E RISCHIO**
+1. L'utente preme il pulsante "Calcolo delle classi di vulnerabilità e rischio"
+2. Il sistema mostra la pagina
+3. L'utente riempie i campi di input, secondo le sue esigenze, grazie all'aiuto di menù a tendina
+4. L'utente preme il pulsante "Conferma"
+5. Il sistema procede al calcolo
+6. Il sistema mostra il punteggio totale
+7. L'utente vede il risultato e preme il pulsante "Prosegui"
+8. Il sistema mostra la pagina per il calcolo della classe di vulnerabilità
+9. L'utente riempie i campi di input, secondo le sue esigenze, grazie all'aiuto di menù a tendina
+10. L'utente preme il pulsante "Conferma"
+11. Il sistema procede al calcolo
+12. Il sistema mostra i risultati finali
+13. Il caso d'uso termina
+
 * **CALCOLO DEI COSTI DI INTERVENTO**
+1. L'utente preme il pulsante "Calcolo dei costi di intervento"
+2. Il sistema mostra la pagina
+3. L'utente riempie i campi di input, secondo le sue esigenze, grazie all'aiuto di menù a tendina
+4. Il sistema procede al calcolo di alfa e beta
+5. Il sistema mostra il valore di alfa e beta
+6. L'utente vede il risultato e preme il pulsante "Prosegui"
+7. Il sistema procede al calcolo successivo
+8. Il sistema mostra i risultati finali
+9. Il caso d'uso termina
