@@ -83,5 +83,15 @@
 3. Il caso d'uso termina
 
 * **INDIVIDUAZIONE DEGLI INTERVENTI SU UN EDIFICIO**
+1. L'utente preme il pulsante Individuazione degli interventi
+2. Il sistema mostra la pagina
+3. L'utente riempie i campi di input, secondo le sue esigenze, grazie all'aiuto di un menù a tendina
+4. L'utente preme il tasto conferma
+5. Il sistema cerca un riscontro dei dati nel database
+6. Il sistema mostra i codici associati a tutti gli interventi suggeriti
+7. L'utente seleziona un codice
+8. Il sistema mostra la scheda descrittiva del codice selezionato
+9. Il caso d'uso termina
+
 * **CALCOLO DELLE CLASSI DI VULNERABILITA' E RISCHIO**
 * **CALCOLO DEI COSTI DI INTERVENTO**
