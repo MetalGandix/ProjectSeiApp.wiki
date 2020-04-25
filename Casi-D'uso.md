@@ -10,9 +10,13 @@
 3.a. Le credenziali inserite non corrispondono ad un utente registrato
 1. Il caso d'uso termina.
 
-* LOGOUT
-* INSERIRE DATI NEL DATABASE
-* RIMUOVERE DATI NEL DATABASE
+* **LOGOUT**
+1. L'amministratore vuole effettuare il logout dal sistema
+2. Il sistema fa uscire l'amministratore dal sistema
+3. Il caso d'uso termina
+
+* **INSERIRE DATI NEL DATABASE**
+* **RIMUOVERE DATI NEL DATABASE**
 
 
 
@@ -27,7 +31,13 @@
 3.a. Le credenziali inserite non corrispondono ad un utente registrato
 1. Il sistema chiede di inserire email e password
 2. Il caso d'uso termina.
-* LOGOUT
+
+
+* **LOGOUT**
+1. L'utente vuole effettuare il logout dal sistema
+2. Il sistema fa uscire l'utente dal sistema
+3. Il caso d'uso termina
+
 * INDIVIDUAZIONE DEGLI INTERVENTI SU UN EDIFICIO
 * CALCOLO DELLE CLASSI DI VULNERABILITA' E RISCHIO
 * CALCOLO DEI COSTI DI INTERVENTO
