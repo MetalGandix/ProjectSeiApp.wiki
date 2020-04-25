@@ -19,7 +19,26 @@
 3. Il caso d'uso termina
 
 * **INSERIRE DATI NEL DATABASE**
+1. L'amministratore entra nella pagina per inserire nuovi dati
+2. L'amministratore inserisce dei dati (parametri per le formule e schede descrittive associate ai codici)
+3. L'amministratore preme il tasto inserisci
+4. Il sistema controlla se i dati sono già presenti nel database
+5. Il sistema inserisce i nuovi dati nel database
+6. Il sistema manda un messaggio di conferma
+7. Il caso d'uso termina
+
+4.a I dati sono già presenti nel database
+1. Il sistema manda un messaggio di notifica
+2. Il caso d'uso termina
+
+
 * **RIMUOVERE DATI NEL DATABASE**
+1. L'amministratore accede alla pagina del database
+2. L'amministratore cerca il dato che vuole rimuovere
+3. L'amministratore seleziona il dato
+4. L'amministratore preme il tasto rimuovi
+5. Il sistema aggiorna il database
+6. Il caso d'uso termina
 
 
 
