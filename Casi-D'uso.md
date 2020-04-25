@@ -45,10 +45,11 @@
 2. L'Utente preme il pulsante accedi
 3. Il sistema controlla che le credenziali inserite corrispondano ad un utente registrato
 4. Il sistema effettua il login dell'utente
+5. Il caso d'uso termina
 
 3.a. Le credenziali inserite non corrispondono ad un utente registrato
 1. Il sistema chiede di inserire email e password
-2. Il caso d'uso termina.
+2. Jump to 1.
 
 
 
