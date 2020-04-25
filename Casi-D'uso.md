@@ -6,7 +6,7 @@
 4. Il sistema effettua il login dell'amministratore
 
 3.a. Le credenziali inserite non corrispondono ad un utente registrato
- 1. Il caso d'uso termina.
+  1.  1. Il caso d'uso termina.
 
 * LOGOUT
 * INSERIRE DATI NEL DATABASE
